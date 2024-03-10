@@ -1,0 +1,1 @@
+A continuación se presentan los puntos 1 a 4 de la entrega 1 
