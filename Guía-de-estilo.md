@@ -71,7 +71,7 @@ El objetivo principal de estas limitaciones es facilitar el uso de dos ventanas 
 
 No siempre es necesario agregar caracteres especiales al continuar en la siguiente línea, por ejemplo, al definir cadenas de texto, documentación o funciones.
 
-Cuando se quiere hacer un salto de línea, se emplea el carácter "/", y se mantiene una indentación adecuada.
+Cuando se quiere hacer un salto de línea, se emplea el carácter "\", y se mantiene una indentación adecuada.
 
 ~~~
 # Ejemplo
