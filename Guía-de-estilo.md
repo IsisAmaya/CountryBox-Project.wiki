@@ -4,9 +4,9 @@ En esta pagina se define la guía de estilo para el proyecto de CountryBox basad
 
 1. [Identación](#Identación)
 2. [Longitud de líneas](#Longituddelíneas)
-3. [Lineas en blanco](#Lineas en blanco)
-4. [Importaciones de código](#Importaciones de código)
-5. [Convenciones de nombre](#Convenciones de nombre)
+3. [Lineas en blanco](#Lineasenblanco)
+4. [Importaciones de código](#Importacionesdecódigo)
+5. [Convenciones de nombre](#Convencionesdenombre)
 6. [Bibliografía](#Bibliografía)
 
 ### Identación
