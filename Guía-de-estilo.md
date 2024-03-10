@@ -1,5 +1,9 @@
-En esta pagina se definen claves ...
+En esta pagina se define la guía de estilo para el proyecto de CountryBox basada en la guía de estilo oficial de Python PEP8
 
+## Contenido 
+
+1. [Identacio](#Identación)
+2. [Longitud de lineas](#Longitud de lineas)
 
 ### Identación
 
@@ -109,3 +113,61 @@ class Perro:
 
 ~~~
  
+### Importaciones de codigo
+
+Varias recomendaciones respecto al uso de import:
+
+- El uso de import debe ser en lineas separadas
+- Importaciones usando * (wildcard) deben de ser evitadas.
+
+~~~
+# Mal
+import json, sys
+
+# Bien
+import json
+import sys
+
+# evitar!
+from pkg import * 
+~~~
+
+Sin embargo, es correcto:
+
+~~~
+# Bien
+from json import dump, load
+~~~
+
+### Convenciones de nombre 
+
+Las siguientes reglas aplican para los nombres de cada tipo de objeto.
+
+- **Caracteres a evitar:** o, O, l y L (letra O y letra L) dado que se pueden confundir con un 0 o un 1 dependiendo del tipo de fuente usada.
+- **Nombre de modules y paquetes:** se escriben en minúsculas y se desaconseja el uso de barras bajas, manteniendo los nombres lo más cortos posibles.
+- **Nombrado de clases:** se usa el CamelCase, donde la primera letra de cada palabra es mayúscula.
+- **Excepciones:** igual que el de clases pero con el sufijo «Error».
+- **Nombres de variables y funciones:** se usan palabras en minúscula separadas por barras bajas.
+- **Constantes:** en mayúsculas.
+
+~~~
+# Ejemplo
+from vehiculos import Coche
+
+MAXIMO_AVANZAR = 500
+
+class LimiteDeKilometrosAlcanzadoError(Exception):
+    pass
+
+class Saet(Coche):
+    posicion = 0
+
+    def avanza(self, num_km):
+        nueva_posicion += num_km
+
+        if nueva_posicion > MAXIMO_AVANZAR:
+            self.posicion = MAXIMO_AVANZAR
+            raise LimiteDeKilometrosAlcanzadoError
+        else:
+            self.posicion = nueva_posicion
+~~~
