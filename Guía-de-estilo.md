@@ -2,8 +2,12 @@ En esta pagina se define la guía de estilo para el proyecto de CountryBox basad
 
 ## Contenido 
 
-1. [Identacio](#Identación)
-2. [Longitud de lineas](#Longitud de lineas)
+1. [Identación](#Identación)
+2. [Longitud de líneas](#Longitud de líneas)
+3. [Lineas en blanco](#Lineas en blanco)
+4. [Importaciones de código](#Importaciones de código)
+5. [Convenciones de nombre](#Convenciones de nombre)
+6. [Bibliografía](#Bibliografía)
 
 ### Identación
 
@@ -113,7 +117,7 @@ class Perro:
 
 ~~~
  
-### Importaciones de codigo
+### Importaciones de código
 
 Varias recomendaciones respecto al uso de import:
 
@@ -171,3 +175,11 @@ class Saet(Coche):
         else:
             self.posicion = nueva_posicion
 ~~~
+
+## Bibliografía
+
+El siguiente material fue utilizado para construir esta guía
+
+[Guía de estilo para el código Python – PEP 8 en Español](https://recursospython.com/pep8es.pdf)
+[PEP 8 – Guía de estilos en Python](https://elpythonista.com/pep-8)
+[PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/#naming-conventions)
