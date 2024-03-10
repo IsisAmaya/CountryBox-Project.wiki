@@ -180,6 +180,6 @@ class Saet(Coche):
 
 El siguiente material fue utilizado para construir esta guía
 
-[Guía de estilo para el código Python – PEP 8 en Español](https://recursospython.com/pep8es.pdf)
-[PEP 8 – Guía de estilos en Python](https://elpythonista.com/pep-8)
-[PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/#naming-conventions)
+1. [Guía de estilo para el código Python – PEP 8 en Español](https://recursospython.com/pep8es.pdf)
+2. [PEP 8 – Guía de estilos en Python](https://elpythonista.com/pep-8)
+3. [PEP 8 – Style Guide for Python Code](https://peps.python.org/pep-0008/#naming-conventions)
