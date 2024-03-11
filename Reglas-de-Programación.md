@@ -2,7 +2,7 @@ A continuación se definen varias reglas que deben ser aplicadas en el Proyecto 
 
 ## Contenido
 
-1. [Reglas para rutas](#Reglas para rutas)
+1. [Reglas para rutas](#Reglaspararutas)
 2. [Reglas para controladores](#Reglasparacontroladores)
 3. [Reglas para vistas](#Reglasparavistas)
 4. [Reglas para modelos ](#Reglasparamodelos )
