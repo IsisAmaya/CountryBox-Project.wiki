@@ -137,4 +137,7 @@ class Company(models.Model):
 
 ## Bibliografia
 
+[Coding Style For Django](https://gist.github.com/TechRancher/6440451a05797d8e1c61642347ca6b69)
+[Guideline/Coding Standard for Django Application](https://horaon.medium.com/guide-line-for-django-application-e1a1c075aeed)
+[Django Tips #22 Designing Better Models](https://simpleisbetterthancomplex.com/tips/2018/02/10/django-tip-22-designing-better-models.html)
 
