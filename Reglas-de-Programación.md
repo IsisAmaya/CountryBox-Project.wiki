@@ -2,7 +2,14 @@ A continuación se definen varias reglas que deben ser aplicadas en el Proyecto 
 
 ## Contenido
 
-### Regla para rutas
+1. [Reglas para rutas](#Reglaspararutas)
+2. [Reglas para controladores](#Reglasparacontroladores)
+3. [Reglas para vistas](#Reglasparavistas)
+4. [Reglas para modelos ](#Reglasparamodelos)
+5. [Otros](#Otros)
+6. [Bibliografia](#Bibliografia)
+
+### Reglas para rutas
 
 - Toda ruta debe estar asociada a un controlador (views.py)
 
@@ -23,7 +30,7 @@ path('products/create', ProductCreateView.as_view(), name='formU'),
 path('products/create', ProductCreateView.as_view(), name='form_user'),
 ~~~
 
-### Regla para controladores
+### Reglas para controladores
 
 - Solo se utilizaran clases para los controladores (Class Based View)
 
@@ -31,7 +38,7 @@ path('products/create', ProductCreateView.as_view(), name='form_user'),
 
 - El primer parámetro en una función de controlador (views.py) debe ser request.
 
-### Regla para vistas
+### Reglas para vistas
 
 - Toda vista debe extender del base.html
 
@@ -63,7 +70,7 @@ path('products/create', ProductCreateView.as_view(), name='form_user'),
 ~~~
 
 
-### Regla para modelos 
+### Reglas para modelos 
 
 - La clase Meta debería aparecer después de definir los campos. 
 Coloque una sola línea en blanco para separar los campos y la definición de clase. 
