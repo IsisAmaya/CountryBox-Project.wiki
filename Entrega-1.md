@@ -1,7 +1,7 @@
 A continuación se presentan los puntos 1 a 4 de la entrega 1 
 
 # 2. Modelo verbal definitivo #
-== Proyecto Country Box ==
+## Proyecto Country Box ##
 
 === Objetivo ===
 
