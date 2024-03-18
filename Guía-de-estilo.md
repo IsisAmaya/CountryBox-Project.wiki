@@ -149,7 +149,7 @@ Las siguientes reglas aplican para los nombres de cada tipo de objeto.
 
 - **Caracteres a evitar:** o, O, l y L (letra O y letra L) dado que se pueden confundir con un 0 o un 1 dependiendo del tipo de fuente usada.
 - **Nombre de modules y paquetes:** se escriben en minúsculas y se desaconseja el uso de barras bajas, manteniendo los nombres lo más cortos posibles.
-- **Nombrado de clases:** se usa el CamelCase, donde la primera letra de cada palabra es mayúscula.
+- **Nombrado de clases:** se usa el PascalCase, donde la primera letra de cada palabra es mayúscula.
 - **Excepciones:** igual que el de clases pero con el sufijo «Error».
 - **Nombres de variables y funciones:** se usan palabras en minúscula separadas por barras bajas.
 - **Constantes:** en mayúsculas.
