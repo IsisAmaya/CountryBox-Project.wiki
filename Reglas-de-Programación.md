@@ -32,7 +32,7 @@ path('products/create', ProductCreateView.as_view(), name='form_user'),
 
 ### Reglas para controladores
 
-- Solo se utilizaran clases para los controladores (Class Based View)
+- Solo se utilizaran funciones para los controladores (Class Based View)
 
 - Si la clase que estás creando está relacionada con una vista, asegúrate de incluir "View" al final de su nombre.
 
