@@ -2,7 +2,8 @@ Cuales son las 4 funcionalidades interesantes, y en qué archivos están impleme
 
 ## 1. Recomendaciones
 
-### De que se trata: En la pagina principal o Home aparecerán en tres tarjetas, los productos recomendados por nosotros.
+### De que se trata: 
+En la pagina principal o Home aparecerán en tres tarjetas, los productos recomendados por nosotros.
 (Cabe resaltar que por el momento esta función simplemente escoge 3 productos al azar de la base de datos para mostrarlos como recomendación)
 
 ### Implementación: 
@@ -18,7 +19,8 @@ Líneas de código de la 16 a la 30 en el archivo views.py de la app users:
 
 ## 3. Ordenamiento de productos por precio
 
-### De que se trata: Es una simple función de ordenamiento de los productos de acuerdo a su precio.
+### De que se trata: 
+Es una simple función de ordenamiento de los productos de acuerdo a su precio.
 Los clientes pueden ordenar de mayor a menor precio y viceversa.
 
 ### Implementación: 
