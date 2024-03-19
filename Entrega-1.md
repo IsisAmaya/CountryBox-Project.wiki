@@ -2,6 +2,8 @@ A continuación se presentan los puntos 1 a 4 de la entrega 1
 
 # 1. Logo del proyecto #
 
+![Logo](https://github.com/IsisAmaya/CountryBox-Project/assets/88865356/a87d5375-943f-4658-8391-5cf49ef52e57)
+
 
 # 2. Modelo verbal definitivo #
 ## Proyecto Country Box ##
