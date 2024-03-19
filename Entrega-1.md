@@ -1,5 +1,8 @@
 A continuación se presentan los puntos 1 a 4 de la entrega 1 
 
+# 1. Logo del proyecto #
+
+
 # 2. Modelo verbal definitivo #
 ## Proyecto Country Box ##
 
@@ -23,3 +26,11 @@ El proyecto incluirá el desarrollo de la plataforma de ecommerce, la simulació
 - Acceso a productos de diferentes partes del mundo de manera rápida y fácil.
 - Posibilidad de personalizar los productos a adquirir según los gustos del cliente.
 - Diversificación de productos disponibles en el mercado local.
+
+
+# 3. Diagrama de clases #
+![Diagrama de clases](https://github.com/IsisAmaya/CountryBox-Project/assets/93448472/1b961494-14e5-493e-bb89-75abaa94ea94)
+
+
+# 4. Diagrama de arquitectura #
+![Diagrama arquitectura CountryBox](https://github.com/IsisAmaya/CountryBox-Project/assets/93448472/8196c96c-40d5-4608-8380-f75ac1b232aa)
