@@ -21,7 +21,7 @@ Líneas de código de la 16 a la 30 en el archivo views.py de la app users:
 
 ### De que se trata: 
 Es una simple función de ordenamiento de los productos de acuerdo a su precio.
-Los clientes pueden ordenar de mayor a menor precio y viceversa.
+Los clientes pueden ordenar de mayor a menor precio los productos y viceversa.
 
 ### Implementación: 
 Se encuentra en el archivo list.html y el views.py de products:
