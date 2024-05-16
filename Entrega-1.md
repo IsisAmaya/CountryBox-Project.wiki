@@ -31,7 +31,7 @@ El proyecto incluirá el desarrollo de la plataforma de ecommerce, la simulació
 
 # 3. Diagrama de clases #
 
-![Diagrama final](https://github.com/IsisAmaya/CountryBox-Project/assets/100328242/bd5b8828-ce55-4db0-b3ee-793c60734611)
+![Diagrama de clases CountryBox](https://github.com/IsisAmaya/CountryBox-Project/assets/88865356/3aa73d05-93be-46f8-a7f2-3215de8b43a7)
 
 # 4. Diagrama de arquitectura #
 ![Diagrama arquitectura CountryBox](https://github.com/IsisAmaya/CountryBox-Project/assets/93448472/a765b1c9-f57b-4887-b08e-83a6b9075e10)
